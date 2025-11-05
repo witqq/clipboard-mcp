@@ -10,6 +10,10 @@
 > ⚠️ **Version 0.0.1 - Experimental Release**  
 > This is an early experimental version that may contain bugs, incomplete features, and breaking changes. Use at your own risk and expect frequent updates.
 
+<a href="https://glama.ai/mcp/servers/@witqq/clipboard-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@witqq/clipboard-mcp/badge" alt="Clipboard Server MCP server" />
+</a>
+
 ## 🎯 Overview
 
 Context-efficient file editing MCP server using pattern-based copy/paste operations. Provides an alternative to traditional exact-string editing tools by using text patterns and markers for content manipulation.
